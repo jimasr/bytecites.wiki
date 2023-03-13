@@ -9,5 +9,5 @@ Bytecites was developed using the Symfony PHP framework, a powerful and flexible
 
 ## Contributors
 
-[Hazim Asri](https://github.com/jimasr)
+[Hazim Asri](https://github.com/jimasr)  
 [Steve Pennec](https://github.com/PennecStv)
